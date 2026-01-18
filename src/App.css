@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:wght@400;500&display=swap');
+
+body {
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  min-height: 100vh;
+  margin: 0;
+  font-family: 'Rubik', sans-serif;
+  display: flex;
+  justify-content: center;
+  padding-top: 50px;
+}
+
+.app-container {
+  background: white;
+  width: 400px;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+h1 { color: #333; margin-bottom: 30px; }
+
+/* שורת ההוספה */
+.input-group { display: flex; gap: 10px; margin-bottom: 30px; }
+
+.task-input {
+  flex-grow: 1;
+  padding: 12px;
+  border: 2px solid #eee;
+  border-radius: 12px;
+  outline: none;
+  font-family: 'Rubik';
+}
+
+.add-btn {
+  background: #6c5ce7;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.add-btn:hover { background: #5649c0; transform: translateY(-2px); }
+
+/* רשימת המשימות */
+.task-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  margin-bottom: 10px;
+  background: #f8f9fa;
+  border-radius: 12px;
+  align-items: center;
+  transition: 0.3s;
+}
+
+.task-item:hover { background: white; box-shadow: 0 5px 15px rgba(0,0,0,0.05); }
+
+.task-content { display: flex; gap: 10px; align-items: center; font-size: 1.1rem; }
+
+.completed span { text-decoration: line-through; color: #b2bec3; }
+
+.delete-btn {
+  background: none;
+  border: none;
+  color: #ff7675;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+.delete-btn:hover { color: #d63031; transform: scale(1.2); }
